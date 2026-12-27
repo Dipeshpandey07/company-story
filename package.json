@@ -1,0 +1,12 @@
+{
+  "name": "company-story",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A company's filings turned into a one-page story",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "node --test tests/*.test.mjs",
+    "test:page": "python3 tests/page_check.py"
+  }
+}

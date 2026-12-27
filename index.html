@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Company story from filings</title>
+  <meta name="description" content="A company’s filings turned into a one-minute story, with every number traced to its filing.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/anek-latin-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the story</a>
+  <header class="top">
+    <div class="wrap">
+      <p class="site">Company story</p>
+      <div class="picker">
+        <button type="button" id="back" hidden>Show example</button>
+        <button type="button" id="choose">Open another file</button>
+        <input type="file" id="file" accept=".json,application/json" hidden>
+      </div>
+    </div>
+  </header>
+  <p id="status" class="visually-hidden" role="status"></p>
+  <main id="main" tabindex="-1">
+    <div class="wrap state"><h1>Reading the filings…</h1></div>
+    <noscript><div class="wrap state"><p>This page needs JavaScript to read and check the filings. Please turn it on and reload.</p></div></noscript>
+  </main>
+  <footer class="wrap foot">
+    <p>Built only from the filings in the file. A file you open is read in your browser and is not sent anywhere.</p>
+    <p>This is a reading aid. It is not legal, tax or audit advice.</p>
+  </footer>
+  <dialog id="source" aria-labelledby="source-title"></dialog>
+</body>
+</html>
